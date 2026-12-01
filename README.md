@@ -126,11 +126,13 @@ MindGuard is designed for deployment on edge hardware. All models run locally wi
 ## Citation
 
 ```bibtex
-@inproceedings{mindguard2026,
-  title={MindGuard: Risk-Aware Agentic Reasoning with VLM for Physical and Mental Threat Detection Across Multimodal Signals},
-  author={[Sanaullah]},
+@article{byung2026mindguard,
+  title={MindGuard: Embedded agentic VLM for real-time multimodal threat detection in physical AI},
+  author={Byung-Kil, Han and Jungeblut, Thorsten and Dmitrienko, Alexandra and Park, Dong Il and others},
+  journal={Neurocomputing},
+  pages={134624},
   year={2026},
-  url={https://github.com/Rao-Sanaullah/MindGuard}
+  publisher={Elsevier}
 }
 ```
 
